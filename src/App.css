@@ -1,0 +1,68 @@
+.App {
+  text-align: center;
+}
+.input-text {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 15px;
+  width: 100%;
+  max-width: 300px;
+  outline: none;
+}
+.input-text:focus {
+  border: 2px solid #007bff;
+}
+.input-text:hover {
+  border: 2px solid #007bff;
+}
+.add {
+  padding: 12px 20px;
+  margin-left: 8px;
+  background-color: #7869ef;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+}
+.todo-text {
+  font-size: 24px;
+  margin-left: 50px;
+}
+.completed {
+  text-decoration: line-through;
+}
+.delete-btn {
+  padding: 12px 20px;
+  background-color: #e30a0a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.3);
+}
+.check-box {
+  padding: 10px;
+  height: 24px;
+  width: 24px;
+}
+.todo-list {
+  display: flex;
+  align-items: center; /* vertical alignment */
+  justify-content: space-between; /* equal horizontal spacing */
+  gap: 1rem; /* optional spacing between items */
+  padding: 0.5rem;
+  border: 1px solid #ddd; /* optional styling */
+  border-radius: 8px;
+  margin: 10px 100px 10px 100px;
+}
+.todo-info {
+  gap: 20px;
+}
